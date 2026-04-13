@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регестрація — Валерія Кацевал</title>
+  <meta name="description" content="Зареєструйтеся на сайті Валерії Кацевал." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+ 
+  <nav>
+    <a href="index.html" class="nav-logo"><span>В</span>алерія Кацевал</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="about.html">Про мене</a></li>
+      <li><a href="hobbies.html">Хоббі</a></li>
+      <li><a href="register.html">Регестрація</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="about.html">Про мене</a>
+    <a href="hobbies.html">Хоббі</a>
+    <a href="register.html">Регестрація</a>
+  </div>
+
+  <main class="page">
+    <section class="register-section container">
+
+      <div class="register-box">
+        <div class="register-header reveal">
+          <p class="section-label">Новий користувач</p>
+          <div class="deco-line centered"></div>
+          <h1>Реєстрація</h1>
+          <p>Заповніть форму, щоб приєднатися</p>
+        </div>
+        <div class="form-card reveal">
+
+          <form id="registerForm" novalidate>
+
+            <div class="form-group">
+              <label for="firstName">Ім'я</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Введіть ваше ім'я"
+                autocomplete="given-name"
+              />
+              <div class="field-error" id="firstNameError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="lastName">Прізвище</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Введите вашу фамилию"
+                autocomplete="family-name"
+              />
+              <div class="field-error" id="lastNameError"></div>
+            </div>
+
+            <div class="form-divider"></div>
+
+            <div class="form-group">
+              <label for="username">Username</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="наприклад: valeria_katseval"
+                autocomplete="username"
+                spellcheck="false"
+              />
+              <div class="field-error" id="usernameError"></div>
+            </div>
+
+            <p style="
+              font-size: 0.73rem;
+              color: var(--text-dim);
+              line-height: 1.6;
+              margin-bottom: 1.5rem;
+            ">
+              Username: 3–20 символів, тільки латинські літери, цифри,
+              нижнє підкреслення&nbsp;<code style="color:var(--text-muted);">_</code>
+              и точка&nbsp;<code style="color:var(--text-muted);">.</code>
+            </p>
+
+            <button type="submit" class="form-submit">
+              Зареєструватися
+            </button>
+
+          </form>
+
+          <div class="success-message" id="successMessage">
+            <div class="success-icon">✓</div>
+            <h3>Ласкаво просимо!</h3>
+            <p>Реєстрація пройшла успішно.</p>
+            <div class="success-username" id="successUsername"></div>
+            <div style="margin-top: 2rem; display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
+              <a href="index.html" class="btn btn-primary" style="font-size:0.78rem;">На головну</a>
+              <a href="about.html" class="btn btn-outline" style="font-size:0.78rem;">Про мене</a>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="reveal" style="text-align: center; margin-top: 1.5rem; font-size: 0.82rem; color: var(--text-dim);">
+          Вже зареєстровані?
+          <a href="index.html" style="color: var(--accent);">На головну →</a>
+        </p>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Валерія Кацевал</span> · SEO / власниця сайту</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

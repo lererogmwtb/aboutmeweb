@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Валерія Кацевал — Персональный сайт</title>
+  <meta name="description" content="Персональный сайт Валерії Кацевал — SEO, дізайнер и творча особа." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+ 
+  <nav>
+    <a href="index.html" class="nav-logo"><span>В</span>алерія Кацевал</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="about.html">Про мене</a></li>
+      <li><a href="hobbies.html">Хоббі</a></li>
+      <li><a href="register.html">Регестрація</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+ 
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="about.html">Про мене</a>
+    <a href="hobbies.html">Хоббі</a>
+    <a href="register.html">Регестрація</a>
+  </div>
+ 
+  <main class="page">
+    <section class="hero">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Вітаю вас на моєму сайті</p>
+
+        <h1 class="hero-name">
+          Валерія<br><em>Кацевал</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          SEO, графічний дизайнер та любитель малювання,
+          танців та моди — роблю візуальні історії.
+        </p>
+
+        <div class="hero-tags">
+          <span class="tag">SEO</span>
+          <span class="tag">Дизайн</span>
+          <span class="tag">Творчість</span>
+          <span class="tag">Мода</span>
+          <span class="tag">Танці</span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="about.html" class="btn btn-primary">
+            Дізнатися про мене
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="register.html" class="btn btn-outline">Зареєструватися</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">Scroll</div>
+    </section>
+
+    <section class="stats-strip container">
+      <div class="stats-grid">
+        <div class="reveal">
+          <span class="stat-number" data-target="3" data-suffix="+">0+</span>
+          <span class="stat-label">Роки досвіду</span>
+        </div>
+        <div class="reveal">
+          <span class="stat-number" data-target="40" data-suffix="+">0+</span>
+          <span class="stat-label">Проектів</span>
+        </div>
+        <div class="reveal">
+          <span class="stat-number" data-target="3" data-suffix="">0</span>
+          <span class="stat-label">Напрямки хобі</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" style="padding: 5rem 0 6rem;">
+      <div style="margin-bottom: 3rem;">
+        <p class="section-label reveal">Навігація</p>
+        <div class="deco-line reveal"></div>
+        <h2 class="reveal" style="font-size: clamp(1.8rem, 3vw, 2.5rem);">
+          Досліджуйте сайт
+        </h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem;">
+
+        <a href="about.html" class="card reveal" style="display: block;">
+          <div style="font-size: 2rem; margin-bottom: 1rem;">👤</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Про мене</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">
+            Біографія, навички та історія — все про те, хто я.
+          </p>
+          <div style="margin-top: 1.25rem; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent);">
+            Читати →
+          </div>
+        </a>
+
+        <a href="hobbies.html" class="card reveal" style="display: block;">
+          <div style="font-size: 2rem; margin-bottom: 1rem;">🎨</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Хоббі</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">
+            Малювання, танці та дизайн — мої улюблені заняття.
+          </p>
+          <div style="margin-top: 1.25rem; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent);">
+            Дивитися →
+          </div>
+        </a>
+
+        <a href="register.html" class="card reveal" style="display: block;">
+          <div style="font-size: 2rem; margin-bottom: 1rem;">✍️</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Регестрація</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">
+            Зареєструйтеся, щоб стати частиною спільноти.
+          </p>
+          <div style="margin-top: 1.25rem; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent);">
+            Перейти →
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  
+  <footer>
+    <p>© 2026 <span>Валерія Кацевал</span> · SEO / власник сайту</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

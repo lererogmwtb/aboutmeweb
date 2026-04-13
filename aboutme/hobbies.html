@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Хоббі — Валерія Кацевал</title>
+  <meta name="description" content="Хоббі Валерії Кацевал: малювання, танці та дизайн." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo"><span>В</span>алерія Кацевал</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="about.html">Про мене</a></li>
+      <li><a href="hobbies.html">Хоббі</a></li>
+      <li><a href="register.html">Регестрація</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="about.html">Про мене</a>
+    <a href="hobbies.html">Хобі</a>
+    <a href="register.html">Регестрація</a>
+  </div>
+
+  <main class="page">
+
+    
+    <section class="hobbies-hero container">
+      <p class="section-label reveal">Мої захоплення</p>
+      <div class="deco-line centered reveal"></div>
+      <h1 class="reveal">Хобі &amp; <em style="font-style:italic;color:var(--accent);">Пристрасті</em></h1>
+      <p class="reveal" style="margin-top:1rem;">
+        Творчість – це не лише робота. Це спосіб дихати,
+        думати і висловлювати себе щодня.
+      </p>
+    </section>
+
+    <section class="container">
+      <div class="hobbies-grid">
+
+        
+        <article class="hobby-card drawing reveal">
+          <div class="hobby-banner">
+            <div class="hobby-banner-inner">🎨</div>
+            <span class="hobby-tag">Творчість</span>
+          </div>
+          <div class="hobby-body">
+            <h3>Малювання</h3>
+            <p>
+              Малювання – моя перша та головна пристрасть. Я працюю як із традиційними
+              техніками (акварель, олівець, туш), і у цифрових редакторах.
+              Для мене це медитація: світ зникає, і залишається лише полотно та ідея.
+            </p>
+            <div class="hobby-details">
+              <span class="hobby-detail">Акварель</span>
+              <span class="hobby-detail">Иллюстрация</span>
+              <span class="hobby-detail">Цифровое искусство</span>
+              <span class="hobby-detail">Эскизы</span>
+            </div>
+          </div>
+        </article>
+
+        
+        <article class="hobby-card dancing reveal">
+          <div class="hobby-banner">
+            <div class="hobby-banner-inner">💃</div>
+            <span class="hobby-tag">Рух</span>
+          </div>
+          <div class="hobby-body">
+            <h3>Танці</h3>
+            <p>
+              Танець це мова тіла, якій немає перекладу. я займаюся
+              сучасною хореографією та латиноамериканськими стилями.
+              Рух допомагає мені скинути напругу та знайти новий ритм
+              для творчої роботи
+            </p>
+            <div class="hobby-details">
+              <span class="hobby-detail">Ballet</span>
+              <span class="hobby-detail">Jazz-Funk</span>
+              <span class="hobby-detail">Hip-hop</span>
+              <span class="hobby-detail">Імпровізація</span>
+            </div>
+          </div>
+        </article>
+
+        
+        <article class="hobby-card design reveal">
+          <div class="hobby-banner">
+            <div class="hobby-banner-inner">✂️</div>
+            <span class="hobby-tag">Дизайн</span>
+          </div>
+          <div class="hobby-body">
+            <h3>Дизайн</h3>
+            <p>
+              Я займаюся двома видами дизайну: графічним та дизайном одягу.
+              У першому — створюю айдентику, постери та ілюстрації.
+              У другому — розробляю силуети та конструюю викрійки.
+              Обидва напрями поєднує один: форма має розповідати історію.
+            </p>
+            <div class="hobby-details">
+              <span class="hobby-detail">Графіка</span>
+              <span class="hobby-detail">Айдентика</span>
+              <span class="hobby-detail">Одяг</span>
+              <span class="hobby-detail">Викрійки</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Quote block -->
+      <div class="reveal" style="
+        margin: 0 auto 6rem;
+        max-width: 680px;
+        text-align: center;
+        padding: 3rem 2rem;
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      ">
+        <div style="font-size: 3rem; color: var(--accent); opacity: 0.4; line-height: 1; margin-bottom: 1rem;">"</div>
+        <p style="
+          font-family: 'Playfair Display', serif;
+          font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+          font-style: italic;
+          color: var(--text);
+          line-height: 1.7;
+          margin-bottom: 1.5rem;
+        ">
+          Творчість це не талант, а звичка дивуватися та не боятися помилятися.
+        </p>
+        <p style="font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);">
+          Валерія Кацевал
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 <span>Валерія Кацевал</span> · SEO / власник сайту</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
